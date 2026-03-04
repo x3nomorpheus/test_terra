@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket  = "tfstate-bucket-eu-west-1"
+    bucket  = "interview-terraform-state"
     key     = "terraform/ec2-demo.tfstate"
     region  = "eu-west-1"
     encrypt = true
